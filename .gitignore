@@ -1,0 +1,8 @@
+/target
+/sandbox
+*.db
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
